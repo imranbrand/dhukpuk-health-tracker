@@ -14,6 +14,10 @@ A Bengali-first family wellness and personal health-record tracking web applicat
 - **Repository:** [dhukpuk-health-tracker](https://github.com/imranbrand/dhukpuk-health-tracker)
 - **Portfolio:** [imran-hasan-badhon-portfolio.onrender.com](https://imran-hasan-badhon-portfolio.onrender.com)
 
+## Demo Preview
+
+![Dhukpuk project banner](https://raw.githubusercontent.com/imranbrand/dhukpuk-health-tracker/main/assets/dhukpuk-banner.svg)
+
 ## Contents
 
 - [Overview](#overview)
